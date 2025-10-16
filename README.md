@@ -1,30 +1,55 @@
-# React + TypeScript + Vite
+# 🚀 БЫСТРЫЙ СТАРТ - Telegram Insurance Bot
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📋 Что нужно сделать:
 
-Currently, two official plugins are available:
+### 1. Создать Telegram бота
+- Найти @BotFather в Telegram
+- Отправить `/newbot`
+- Получить токен (например: `1234567890:ABCdefGHI...`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 2. Получить API ключи
+- **Mindee**: https://platform.mindee.com/ (для обработки документов)
+- **OpenAI**: https://platform.openai.com/ (для ИИ, ключ начинается с `sk-`)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
-
-- Configure the top-level `parserOptions` property like this:
-
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+### 3. Создать Node.js проект
+```bash
+mkdir telegram-bot
+cd telegram-bot
+npm init -y
+npm install node-telegram-bot-api mindee openai dotenv axios
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+### 4. Создать файл .env
+```env
+TELEGRAM_BOT_TOKEN=ваш_токен_от_botfather
+MINDEE_API_KEY=ваш_ключ_mindee
+OPENAI_API_KEY=ваш_ключ_openai
+```
+
+### 5. Скопировать код бота
+- Скопировать код из `bot_example.js` в файл `bot.js`
+
+### 6. Запустить бота
+```bash
+node bot.js
+```
+
+### 7. Тестировать
+- Найти бота в Telegram
+- Отправить `/start`
+
+## 📁 Файлы в проекте:
+- `bot_example.js` - готовый код бота
+- `package_example.json` - пример package.json
+- `.env.example` - пример файла с ключами
+- `SETUP_INSTRUCTIONS.md` - подробная инструкция
+
+## ❗ Важно:
+- Все ключи вставлять в .env БЕЗ кавычек
+- Проверить что нет лишних пробелов
+- Файл .env должен быть в корне проекта
+
+## 🆘 Если не работает:
+1. Проверить все ключи в .env
+2. Убедиться что установлены зависимости
+3. Проверить интернет соединение

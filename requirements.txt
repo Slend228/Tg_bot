@@ -1,6 +1,20 @@
-python-telegram-bot==20.7
-mindee==4.8.0
-openai==1.3.0
-python-dotenv==1.0.0
-requests==2.31.0
-Pillow==10.1.0
+# Node.js Telegram Bot Dependencies
+# Установите командой: npm install
+
+# Основные зависимости:
+node-telegram-bot-api@^0.64.0  # Telegram Bot API
+mindee@^4.8.0                  # Обработка документов
+openai@^4.20.0                 # OpenAI API для ИИ
+dotenv@^16.3.1                 # Переменные окружения
+axios@^1.6.0                   # HTTP клиент
+
+# Для разработки:
+nodemon@^3.0.1                 # Автоперезапуск при изменениях
+
+# Команды для установки:
+# npm install node-telegram-bot-api mindee openai dotenv axios
+# npm install --save-dev nodemon
+
+# Запуск:
+# node bot.js
+# или для разработки: npm run dev

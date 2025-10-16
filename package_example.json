@@ -1,0 +1,30 @@
+{
+  "name": "telegram-insurance-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for car insurance processing with document recognition",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "insurance",
+    "mindee",
+    "openai",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "mindee": "^4.8.0",
+    "openai": "^4.20.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
